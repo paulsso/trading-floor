@@ -9,3 +9,4 @@ export { assertConcrete } from './abstract.js';
 export { ConfigError } from './config/ConfigError.js';
 export { parseConfig } from './config/parseConfig.js';
 export { redact } from './text/redact.js';
+export { isValidIsin } from './text/isin.js';

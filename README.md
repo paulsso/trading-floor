@@ -6,7 +6,11 @@ A personal analysis dashboard for **Swedish (later Nordic) listed stocks**. For 
 2. **What kind of business is it, and what could hurt it?** A sourced business profile.
 3. **What's happening?** A news feed of press releases and register events.
 
-All data lives in our own database, built from primary sources (ESEF filings, interim reports, Finansinspektionen registers, press releases). The only purchased data is end-of-day prices. AI agents use the same engine through an MCP server.
+All data lives in our own database, built from primary sources (ESEF filings, interim reports, Finansinspektionen registers, press releases). End-of-day prices are crawled from Avanza and press releases from MFN's public pages, politely and within each site's robots.txt (see the decisions in `docs/sources.md`). Nothing is purchased. AI agents use the same engine through an MCP server.
+
+The initial watchlist is **Volvo B, Ericsson B and Saab B** ([`config/watchlist.json`](config/watchlist.json)).
+
+Crawled data is for private, single-user use: keep deployments with real data private.
 
 > **For educational purposes only. Not financial advice.**
 
@@ -83,4 +87,4 @@ Copy `.env.example` to `.env`. Every variable from spec §14 is listed there wit
 
 ## Licensing of data
 
-Finansinspektionen and Bolagsverket data are free to reuse, and public filings are stored for analysis. The price vendor's licence and the press-release feed's terms decide whether the dashboard or MCP server may serve anyone else. Until those are confirmed, deployments with real data stay private and public demos run on mock data.
+Finansinspektionen and Bolagsverket data are free to reuse, and public filings are stored for analysis. Crawled prices (Avanza, optionally Yahoo) and press-release pages (MFN) come with no reuse licence, so deployments with real data stay private and public demos run on mock data.

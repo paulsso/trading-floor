@@ -1,0 +1,131 @@
+{
+  "chart": {
+    "result": [
+      {
+        "meta": {
+          "currency": "SEK",
+          "symbol": "VOLV-B.ST",
+          "exchangeName": "STO",
+          "isCMEFuture": false,
+          "fullExchangeName": "Stockholm",
+          "instrumentType": "EQUITY",
+          "firstTradeDate": 946886400,
+          "regularMarketTime": 1797006593,
+          "hasPrePostMarketData": false,
+          "gmtoffset": 3600,
+          "timezone": "CET",
+          "exchangeTimezoneName": "Europe/Stockholm",
+          "regularMarketPrice": 341.1,
+          "regularMarketChangePercent": -0.146,
+          "fulldayPrice": 341.1,
+          "fulldayChange": -0.5,
+          "fulldayChangePercent": -0.146,
+          "fiftyTwoWeekHigh": 374.5,
+          "fiftyTwoWeekLow": 276.5,
+          "regularMarketDayHigh": 341.1,
+          "regularMarketDayLow": 334.6,
+          "regularMarketVolume": 2286686,
+          "longName": "AB Volvo (publ)",
+          "shortName": "Volvo, AB ser. B",
+          "chartPreviousClose": 323.1,
+          "priceHint": 2,
+          "currentTradingPeriod": {
+            "pre": {
+              "timezone": "CET",
+              "start": 1796976000,
+              "end": 1796976000,
+              "gmtoffset": 3600
+            },
+            "regular": {
+              "timezone": "CET",
+              "start": 1796976000,
+              "end": 1797006600,
+              "gmtoffset": 3600
+            },
+            "post": {
+              "timezone": "CET",
+              "start": 1797006600,
+              "end": 1797006600,
+              "gmtoffset": 3600
+            }
+          },
+          "dataGranularity": "1d",
+          "range": "1mo",
+          "validRanges": [
+            "1d",
+            "5d",
+            "1mo",
+            "3mo",
+            "6mo",
+            "1y",
+            "2y",
+            "5y",
+            "10y",
+            "ytd",
+            "max"
+          ]
+        },
+        "timestamp": [
+          1796630400,
+          1796716800,
+          1796803200,
+          1796889600,
+          1796976000
+        ],
+        "indicators": {
+          "quote": [
+            {
+              "open": [
+                345.70001220703125,
+                348.3999938964844,
+                346.5,
+                348.0,
+                335.6000061035156
+              ],
+              "volume": [
+                2602327,
+                1997737,
+                2765372,
+                3353782,
+                2373462
+              ],
+              "high": [
+                348.5,
+                349.5,
+                349.8999938964844,
+                349.70001220703125,
+                341.1000061035156
+              ],
+              "low": [
+                344.70001220703125,
+                343.1000061035156,
+                344.8999938964844,
+                340.3999938964844,
+                334.6000061035156
+              ],
+              "close": [
+                346.1000061035156,
+                343.20001220703125,
+                348.70001220703125,
+                341.6000061035156,
+                341.1000061035156
+              ]
+            }
+          ],
+          "adjclose": [
+            {
+              "adjclose": [
+                346.1000061035156,
+                343.20001220703125,
+                348.70001220703125,
+                341.6000061035156,
+                341.1000061035156
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "error": null
+  }
+}

@@ -6,6 +6,19 @@
 
 ---
 
+## 0. Decisions log
+
+Owner decisions made after this spec was written. They override the sections they name. Evidence is in `docs/sources.md`.
+
+| Date | Decision | Overrides |
+|---|---|---|
+| 2026-12-13 | **End-of-day prices are crawled, not bought.** Primary `PriceSource` = Avanza's public site API (`PRICE_SOURCE=avanza`). Yahoo Finance's chart API is an opt-in cross-check and dividend/split source (`PRICE_CROSSCHECK_SOURCE=yahoo`), off by default because its robots.txt disallows crawling | §1.1 "only purchased data", §3.1 EOD row, §14 `PRICE_*` |
+| 2026-12-13 | **Press releases are crawled from MFN's public HTML company pages** (`PRESS_RELEASE_SOURCE=mfn-html`; robots.txt allows them, only feed formats are disallowed). Cision RSS is the backup. `MFN_FEED_ID` stays optional | §3.1 press-release row, §7.1 |
+| 2026-12-13 | **Crawler conduct:** honest User-Agent with `INGEST_CONTACT_EMAIL`, robots.txt respected, ≤ 1 req/s per host by default, `Retry-After` and backoff honoured, no blocking evasion. Real crawled data stays in a private single-user deployment (`PRICE_LICENSE_ALLOWS_REDISTRIBUTION=false`) | §3.10 politeness, §11 |
+| 2026-12-13 | **Initial watchlist:** Volvo B, Ericsson B, Saab B (`config/watchlist.json`). Ingestion, fixtures and E2E start with these; the full main-market universe follows later | §3.9 universe v1, §3.10 backfill |
+
+---
+
 ## 1. Product overview
 
 ### 1.1 What we're building
