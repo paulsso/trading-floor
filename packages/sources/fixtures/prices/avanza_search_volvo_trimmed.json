@@ -1,0 +1,176 @@
+{
+  "totalNumberOfHits": 4,
+  "hits": [
+    {
+      "type": "STOCK",
+      "title": "Volvo Car B (VOLCAR B)",
+      "highlightedTitle": "<mark class=\"bold\">Volvo</mark> Car B (VOLCAR B)",
+      "description": "Volvo Car är en global biltillverkare. Bolaget fo…",
+      "highlightedDescription": "<mark class=\"bold\">Volvo</mark> Car är en…",
+      "path": null,
+      "flagCode": "SE",
+      "orderBookId": "1296604",
+      "urlSlugName": "volvo-car-b",
+      "tradeable": true,
+      "sellable": true,
+      "buyable": true,
+      "price": {
+        "last": "8,90",
+        "currency": "SEK",
+        "todayChangePercent": "−4,91",
+        "todayChangeValue": "−0,46",
+        "todayChangeDirection": -1,
+        "threeMonthsAgoChangePercent": null,
+        "threeMonthsAgoChangeDirection": 0,
+        "spread": "0,27"
+      },
+      "stockSectors": [
+        {
+          "id": 24,
+          "level": 1,
+          "name": "Konsumentvaror & Tjänster",
+          "englishName": "Consumer Goods & Services",
+          "highlightedName": null
+        },
+        {
+          "id": 26,
+          "level": 2,
+          "name": "Fordonsindustri",
+          "englishName": "Automobiles",
+          "highlightedName": null
+        },
+        {
+          "id": 68,
+          "level": 3,
+          "name": "Biltillverkare",
+          "englishName": "Automobiles",
+          "highlightedName": null
+        }
+      ],
+      "fundTags": [],
+      "marketPlaceName": "Stockholmsbörsen",
+      "subType": null,
+      "highlightedSubType": ""
+    },
+    {
+      "type": "STOCK",
+      "title": "Volvo B (VOLV B)",
+      "highlightedTitle": "<mark class=\"bold\">Volvo</mark> B (VOLV B)",
+      "description": "Volvo är verksamt inom fordonsindustrin och fokus…",
+      "highlightedDescription": "<mark class=\"bold\">Volvo</mark> är verksamt…",
+      "path": null,
+      "flagCode": "SE",
+      "orderBookId": "5269",
+      "urlSlugName": "volvo-b",
+      "tradeable": true,
+      "sellable": true,
+      "buyable": true,
+      "price": {
+        "last": "341,10",
+        "currency": "SEK",
+        "todayChangePercent": "−0,15",
+        "todayChangeValue": "−0,50",
+        "todayChangeDirection": -1,
+        "threeMonthsAgoChangePercent": null,
+        "threeMonthsAgoChangeDirection": 0,
+        "spread": "0,03"
+      },
+      "stockSectors": [
+        {
+          "id": 29,
+          "level": 1,
+          "name": "Industri",
+          "englishName": "Industrials",
+          "highlightedName": null
+        },
+        {
+          "id": 6,
+          "level": 2,
+          "name": "Industriella Varor & Tjänster",
+          "englishName": "Industrial Goods & Services",
+          "highlightedName": null
+        },
+        {
+          "id": 125,
+          "level": 3,
+          "name": "Lastbilar & Tunga Fordon",
+          "englishName": "Trucks & Heavy Vehicles",
+          "highlightedName": null
+        }
+      ],
+      "fundTags": [],
+      "marketPlaceName": "Stockholmsbörsen",
+      "subType": null,
+      "highlightedSubType": ""
+    },
+    {
+      "type": "STOCK",
+      "title": "Volvo A (VOLV A)",
+      "highlightedTitle": "<mark class=\"bold\">Volvo</mark> A (VOLV A)",
+      "description": "Volvo är verksamt inom fordonsindustrin och fokus…",
+      "highlightedDescription": "<mark class=\"bold\">Volvo</mark> är verksamt…",
+      "path": null,
+      "flagCode": "SE",
+      "orderBookId": "5268",
+      "urlSlugName": "volvo-a",
+      "tradeable": true,
+      "sellable": true,
+      "buyable": true,
+      "price": {
+        "last": "341,60",
+        "currency": "SEK",
+        "todayChangePercent": "0,00",
+        "todayChangeValue": "0,00",
+        "todayChangeDirection": 0,
+        "threeMonthsAgoChangePercent": null,
+        "threeMonthsAgoChangeDirection": 0,
+        "spread": "0,06"
+      },
+      "stockSectors": [
+        {
+          "id": 29,
+          "level": 1,
+          "name": "Industri",
+          "englishName": "Industrials",
+          "highlightedName": null
+        },
+        {
+          "id": 6,
+          "level": 2,
+          "name": "Industriella Varor & Tjänster",
+          "englishName": "Industrial Goods & Services",
+          "highlightedName": null
+        },
+        {
+          "id": 125,
+          "level": 3,
+          "name": "Lastbilar & Tunga Fordon",
+          "englishName": "Trucks & Heavy Vehicles",
+          "highlightedName": null
+        }
+      ],
+      "fundTags": [],
+      "marketPlaceName": "Stockholmsbörsen",
+      "subType": null,
+      "highlightedSubType": ""
+    }
+  ],
+  "searchQuery": "volvo",
+  "searchFilter": {
+    "types": [
+      "STOCK"
+    ]
+  },
+  "facets": {
+    "types": [
+      {
+        "type": "STOCK",
+        "count": 4
+      }
+    ]
+  },
+  "pagination": {
+    "size": 5,
+    "from": 0
+  }
+}

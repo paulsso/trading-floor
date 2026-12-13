@@ -1,0 +1,13 @@
+{
+  "name": "@tf/core",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Pure domain logic: metrics, valuation, signals, sectors, news and fundamentals pipelines. No network, DB, filesystem or DOM.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "dependencies": {
+    "zod": "^4.6.7"
+  }
+}

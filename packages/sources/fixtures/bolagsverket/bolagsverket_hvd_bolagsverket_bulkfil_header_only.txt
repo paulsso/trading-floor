@@ -1,0 +1,2 @@
+entry: bolagsverket_bulkfil.txt method: 8 csize: 0 usize: 0 flag: 2056
+'organisationsidentitet;namnskyddslopnummer;registreringsland;organisationsnamn;organisationsform;avregistreringsdatum;avregistreringsorsak;pagandeAvvecklingsEllerOmstruktureringsforfarande;registreringsdatum;verksamhetsbeskrivning;postadress'

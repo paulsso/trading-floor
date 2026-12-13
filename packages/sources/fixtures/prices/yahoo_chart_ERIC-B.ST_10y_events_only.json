@@ -1,0 +1,145 @@
+{
+  "chart": {
+    "result": [
+      {
+        "meta": {
+          "currency": "SEK",
+          "symbol": "ERIC-B.ST",
+          "exchangeName": "STO",
+          "isCMEFuture": false,
+          "fullExchangeName": "Stockholm",
+          "instrumentType": "EQUITY",
+          "firstTradeDate": 946886400,
+          "regularMarketTime": 1797006579,
+          "hasPrePostMarketData": false,
+          "gmtoffset": 3600,
+          "timezone": "CET",
+          "exchangeTimezoneName": "Europe/Stockholm",
+          "regularMarketPrice": 105.55,
+          "regularMarketChangePercent": -0.892,
+          "fulldayPrice": 105.55,
+          "fulldayChange": -0.95,
+          "fulldayChangePercent": -0.892,
+          "fiftyTwoWeekHigh": 128.45,
+          "fiftyTwoWeekLow": 84.56,
+          "regularMarketDayHigh": 106.1,
+          "regularMarketDayLow": 104.2,
+          "regularMarketVolume": 5511340,
+          "longName": "Telefonaktiebolaget LM Ericsson (publ)",
+          "shortName": "Ericsson, Telefonab. L M ser. B",
+          "chartPreviousClose": 51.45,
+          "priceHint": 2,
+          "currentTradingPeriod": {
+            "pre": {
+              "timezone": "CET",
+              "end": 1796976000,
+              "start": 1796976000,
+              "gmtoffset": 3600
+            },
+            "regular": {
+              "timezone": "CET",
+              "end": 1797006600,
+              "start": 1796976000,
+              "gmtoffset": 3600
+            },
+            "post": {
+              "timezone": "CET",
+              "end": 1797006600,
+              "start": 1797006600,
+              "gmtoffset": 3600
+            }
+          },
+          "dataGranularity": "1d",
+          "range": "10y",
+          "validRanges": [
+            "1d",
+            "5d",
+            "1mo",
+            "3mo",
+            "6mo",
+            "1y",
+            "2y",
+            "5y",
+            "10y",
+            "ytd",
+            "max"
+          ]
+        },
+        "events": {
+          "dividends": {
+            "1490857200": {
+              "amount": 1.0,
+              "date": 1490857200
+            },
+            "1522306800": {
+              "amount": 1.0,
+              "date": 1522306800
+            },
+            "1553760000": {
+              "amount": 1.0,
+              "date": 1553760000
+            },
+            "1585724400": {
+              "amount": 0.75,
+              "date": 1585724400
+            },
+            "1601535600": {
+              "amount": 0.75,
+              "date": 1601535600
+            },
+            "1617174000": {
+              "amount": 1.0,
+              "date": 1617174000
+            },
+            "1632985200": {
+              "amount": 1.0,
+              "date": 1632985200
+            },
+            "1648623600": {
+              "amount": 1.25,
+              "date": 1648623600
+            },
+            "1664434800": {
+              "amount": 1.25,
+              "date": 1664434800
+            },
+            "1680159600": {
+              "amount": 1.35,
+              "date": 1680159600
+            },
+            "1695884400": {
+              "amount": 1.35,
+              "date": 1695884400
+            },
+            "1712214000": {
+              "amount": 1.35,
+              "date": 1712214000
+            },
+            "1727766000": {
+              "amount": 1.35,
+              "date": 1727766000
+            },
+            "1742976000": {
+              "amount": 1.43,
+              "date": 1742976000
+            },
+            "1758870000": {
+              "amount": 1.42,
+              "date": 1758870000
+            },
+            "1775026800": {
+              "amount": 1.5,
+              "date": 1775026800
+            },
+            "1790578800": {
+              "amount": 1.5,
+              "date": 1790578800
+            }
+          }
+        }
+      }
+    ],
+    "error": null
+  },
+  "_fixture_note": "timestamps and indicators removed; events (dividends, splits) kept verbatim"
+}

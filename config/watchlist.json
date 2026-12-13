@@ -1,0 +1,38 @@
+{
+  "_comment": "Initial watchlist (decided 2026-12-13). Identifiers verified live: ISIN/LEI via FIRDS + GLEIF, order-book ids via Avanza search, symbols via the Yahoo chart endpoint, slugs via MFN company pages.",
+  "instruments": [
+    {
+      "ticker": "VOLV B",
+      "name": "AB Volvo",
+      "isin": "SE0000115446",
+      "lei": "549300HGV012CNC8JD22",
+      "mic": "XSTO",
+      "currency": "SEK",
+      "avanzaOrderbookId": "5269",
+      "yahooSymbol": "VOLV-B.ST",
+      "mfnSlug": "volvo"
+    },
+    {
+      "ticker": "ERIC B",
+      "name": "Telefonaktiebolaget LM Ericsson",
+      "isin": "SE0000108656",
+      "lei": "549300W9JLPW15XIFM52",
+      "mic": "XSTO",
+      "currency": "SEK",
+      "avanzaOrderbookId": "5240",
+      "yahooSymbol": "ERIC-B.ST",
+      "mfnSlug": "ericsson"
+    },
+    {
+      "ticker": "SAAB B",
+      "name": "Saab AB",
+      "isin": "SE0021921269",
+      "lei": "549300ZHO4JCQQI13M69",
+      "mic": "XSTO",
+      "currency": "SEK",
+      "avanzaOrderbookId": "5401",
+      "yahooSymbol": "SAAB-B.ST",
+      "mfnSlug": "saab"
+    }
+  ]
+}

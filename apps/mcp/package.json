@@ -1,0 +1,17 @@
+{
+  "name": "stock-valuation-mcp",
+  "private": true,
+  "version": "0.0.0",
+  "description": "MCP server exposing the valuation engine to AI agents (Milestone 12). For educational purposes only. Not financial advice.",
+  "type": "module",
+  "bin": {
+    "stock-valuation-mcp": "bin/stdio.js"
+  },
+  "files": [
+    "bin",
+    "src"
+  ],
+  "dependencies": {
+    "@tf/core": "*"
+  }
+}
