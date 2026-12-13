@@ -2,23 +2,30 @@
   "name": "trading-floor",
   "private": true,
   "version": "0.0.0",
-  "description": "Stock valuation dashboard — educational analysis tool, not financial advice.",
+  "description": "Nordic stock valuation dashboard — educational analysis tool, not financial advice.",
   "type": "module",
   "engines": {
     "node": ">=20"
   },
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
   "scripts": {
-    "dev": "vite",
-    "dev:server": "node --watch server/index.js",
-    "build": "vite build",
-    "preview": "vite preview",
+    "dev": "concurrently -k -n web,proxy -c cyan,magenta \"npm run dev -w apps/web\" \"npm run dev -w apps/proxy\"",
+    "dev:web": "npm run dev -w apps/web",
+    "dev:proxy": "npm run dev -w apps/proxy",
+    "build": "npm run build -w apps/web",
+    "preview": "npm run preview -w apps/web",
+    "ingest": "node apps/ingest/bin/ingest.js",
     "lint": "eslint .",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "typecheck": "tsc --noEmit -p jsconfig.json",
     "test": "vitest run",
     "test:coverage": "vitest run --coverage",
-    "test:e2e": "playwright test --pass-with-no-tests",
+    "test:e2e": "playwright test",
+    "pack:mcp": "npm pack --dry-run -w apps/mcp",
     "prepare": "husky"
   },
   "lint-staged": {
@@ -33,7 +40,9 @@
     "@playwright/test": "^1.66.0",
     "@tailwindcss/vite": "^4.3.5",
     "@types/node": "^26.6.12",
+    "@types/supertest": "^7.2.1",
     "@vitest/coverage-v8": "^5.1.2",
+    "concurrently": "^10.1.0",
     "eslint": "^10.17.0",
     "eslint-config-prettier": "^10.2.0",
     "globals": "^17.15.0",
@@ -41,12 +50,10 @@
     "jsdom": "^31.3.0",
     "lint-staged": "^17.7.0",
     "prettier": "^3.10.2",
+    "supertest": "^7.3.2",
     "tailwindcss": "^4.3.5",
     "typescript": "^7.0.2",
     "vite": "^8.4.2",
     "vitest": "^5.1.2"
-  },
-  "dependencies": {
-    "chart.js": "^4.6.3"
   }
 }

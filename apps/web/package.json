@@ -1,0 +1,16 @@
+{
+  "name": "@tf/web",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Dashboard single-page app (Vite + Tailwind).",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@tf/core": "*",
+    "chart.js": "^4.6.3"
+  }
+}

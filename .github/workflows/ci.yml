@@ -16,11 +16,11 @@ jobs:
   ci:
     runs-on: ubuntu-latest
     env:
-      VITE_DATA_PROVIDER: mock
+      DATA_PROVIDER: mock # spec P5: CI never touches real sources
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: lts/*
           cache: npm
@@ -35,18 +35,24 @@ jobs:
       - name: Type check
         run: npm run typecheck
 
-      - name: Unit tests with coverage
+      - name: Unit + integration tests with coverage gates
         run: npm run test:coverage
 
       - name: Upload coverage report
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: coverage
           path: coverage/
 
-      - name: Build
+      # Added with their milestones (spec §13): MCP contract snapshot (M12),
+      # prompt-version gate (M7), migration apply/rollback check (M3).
+
+      - name: Build web app
         run: npm run build
+
+      - name: Pack MCP package (dry run)
+        run: npm run pack:mcp
 
       - name: Install Playwright browsers
         run: npx playwright install --with-deps chromium
@@ -65,9 +71,9 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: lts/*
           cache: npm
@@ -77,12 +83,12 @@ jobs:
       - name: Build (mock mode)
         run: npm run build
         env:
-          VITE_DATA_PROVIDER: mock
+          DATA_PROVIDER: mock
           VITE_BASE: /${{ github.event.repository.name }}/
 
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
-          path: dist/
+          path: apps/web/dist/
 
       - id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5

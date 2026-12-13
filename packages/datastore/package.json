@@ -1,0 +1,10 @@
+{
+  "name": "@tf/datastore",
+  "private": true,
+  "version": "0.0.0",
+  "description": "SQLite schema, migrations, repositories and FactQuery (Milestone 3).",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.js"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "@tf/ingest",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Scheduler, jobs, extraction, validation, review and CLI for the data platform.",
+  "type": "module",
+  "bin": {
+    "ingest": "bin/ingest.js"
+  },
+  "dependencies": {
+    "@tf/core": "*"
+  }
+}
