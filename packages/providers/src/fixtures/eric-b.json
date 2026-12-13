@@ -1,0 +1,221 @@
+{
+  "_note": "Real figures from ESEF annual reports FY2022–FY2025 (filings.xbrl.org); R12 = FY2025 until quarterly extraction exists. Prices: last close 2026-12-11 and yearly average closes (Avanza). Mock mode: no live updates.",
+  "entity": {
+    "id": "549300W9JLPW15XIFM52",
+    "lei": "549300W9JLPW15XIFM52",
+    "name": "Telefonaktiebolaget LM Ericsson",
+    "country": "SE",
+    "sectorId": "technology",
+    "branchId": "telecom_equipment"
+  },
+  "instruments": [
+    {
+      "id": "eric-b",
+      "ticker": "ERIC B",
+      "isin": "SE0000108656",
+      "shareClass": "B",
+      "currency": "SEK",
+      "type": "share",
+      "segment": "large",
+      "price": 105.55,
+      "previousClose": 106.5,
+      "priceDate": "2026-12-11",
+      "shares": null,
+      "votesPerShare": null,
+      "avgPrices": {
+        "2022": 79.55,
+        "2023": 56.46,
+        "2024": 69.88,
+        "2025": 82.66
+      }
+    }
+  ],
+  "years": [
+    {
+      "fiscalYear": 2022,
+      "periodEnd": "2022-12-31",
+      "publishedAt": null,
+      "flows": {
+        "revenue": 271546000000,
+        "gross_profit": 113295000000,
+        "ebit": 27020000000,
+        "profit_before_tax": 24609000000,
+        "income_tax": 5497000000,
+        "net_income_owners": 18724000000,
+        "eps_basic": 5.62,
+        "eps_diluted": 5.62,
+        "cfo": 30863000000,
+        "capex_ppe": 4477000000,
+        "capex_intangibles": 1720000000,
+        "dividends_paid": 8415000000,
+        "dps": 2.7
+      },
+      "instants": {
+        "cash": 38349000000,
+        "total_assets": 349537000000,
+        "equity_owners": 134814000000,
+        "total_equity": 133304000000,
+        "borrowings_noncurrent": 26946000000,
+        "lease_liabilities_noncurrent": 6818000000,
+        "borrowings_current": 5984000000,
+        "lease_liabilities_current": 2486000000,
+        "shares_outstanding": 3331672598
+      },
+      "source": {
+        "method": "xbrl",
+        "label": "ESEF annual report 2022",
+        "url": "https://filings.xbrl.org/549300W9JLPW15XIFM52/2022-12-31/ESEF/SE/0/549300W9JLPW15XIFM52-2022-12-31-sv/reports/ixbrlviewer.html",
+        "filing": "549300W9JLPW15XIFM52-2022-12-31-ESEF-SE-0"
+      }
+    },
+    {
+      "fiscalYear": 2023,
+      "periodEnd": "2023-12-31",
+      "publishedAt": null,
+      "flows": {
+        "revenue": 263351000000,
+        "gross_profit": 101602000000,
+        "ebit": -20326000000,
+        "profit_before_tax": -23319000000,
+        "income_tax": 2785000000,
+        "net_income_owners": -26446000000,
+        "eps_basic": -7.94,
+        "eps_diluted": -7.94,
+        "cfo": 7177000000,
+        "capex_ppe": 3297000000,
+        "capex_intangibles": 2173000000,
+        "dividends_paid": 9104000000,
+        "dps": 2.7
+      },
+      "instants": {
+        "cash": 35190000000,
+        "total_assets": 297036000000,
+        "equity_owners": 98673000000,
+        "total_equity": 97408000000,
+        "borrowings_noncurrent": 29218000000,
+        "lease_liabilities_noncurrent": 5220000000,
+        "borrowings_current": 17655000000,
+        "lease_liabilities_current": 2235000000,
+        "shares_outstanding": 3330730479
+      },
+      "source": {
+        "method": "xbrl",
+        "label": "ESEF annual report 2023",
+        "url": "https://filings.xbrl.org/549300W9JLPW15XIFM52/2023-12-31/ESEF/SE/0/549300W9JLPW15XIFM52-2023-12-31-sv/reports/ixbrlviewer.html",
+        "filing": "549300W9JLPW15XIFM52-2023-12-31-ESEF-SE-0"
+      }
+    },
+    {
+      "fiscalYear": 2024,
+      "periodEnd": "2024-12-31",
+      "publishedAt": null,
+      "flows": {
+        "revenue": 247880000000,
+        "gross_profit": 109365000000,
+        "ebit": 4313000000,
+        "profit_before_tax": 2589000000,
+        "income_tax": 2215000000,
+        "net_income_owners": 20000000,
+        "eps_basic": 0.01,
+        "eps_diluted": 0.01,
+        "cfo": 46261000000,
+        "capex_ppe": 2340000000,
+        "capex_intangibles": 1300000000,
+        "dividends_paid": 9233000000,
+        "dps": 2.85
+      },
+      "instants": {
+        "cash": 43885000000,
+        "total_assets": 292374000000,
+        "equity_owners": 94284000000,
+        "total_equity": 92983000000,
+        "borrowings_noncurrent": 31904000000,
+        "lease_liabilities_noncurrent": 5363000000,
+        "borrowings_current": 6137000000,
+        "lease_liabilities_current": 2132000000,
+        "shares_outstanding": 2000000000
+      },
+      "source": {
+        "method": "xbrl",
+        "label": "ESEF annual report 2024",
+        "url": "https://filings.xbrl.org/549300W9JLPW15XIFM52/2024-12-31/ESEF/SE/0/549300W9JLPW15XIFM52-2024-12-31-0-sv/reports/ixbrlviewer.html",
+        "filing": "549300W9JLPW15XIFM52-2024-12-31-ESEF-SE-0"
+      }
+    },
+    {
+      "fiscalYear": 2025,
+      "periodEnd": "2025-12-31",
+      "publishedAt": null,
+      "flows": {
+        "revenue": 236681000000,
+        "gross_profit": 112668000000,
+        "ebit": 38634000000,
+        "profit_before_tax": 38302000000,
+        "income_tax": 9588000000,
+        "net_income_owners": 28428000000,
+        "eps_basic": 8.53,
+        "eps_diluted": 8.51,
+        "cfo": 32954000000,
+        "capex_ppe": 2630000000,
+        "capex_intangibles": 1138000000,
+        "dividends_paid": 9545000000,
+        "dps": 2.85
+      },
+      "instants": {
+        "cash": 43926000000,
+        "total_assets": 279223000000,
+        "equity_owners": 109535000000,
+        "total_equity": 110264000000,
+        "borrowings_noncurrent": 29165000000,
+        "lease_liabilities_noncurrent": 5772000000,
+        "borrowings_current": 3538000000,
+        "lease_liabilities_current": 1789000000,
+        "shares_outstanding": 3332708089
+      },
+      "source": {
+        "method": "xbrl",
+        "label": "ESEF annual report 2025",
+        "url": "https://filings.xbrl.org/549300W9JLPW15XIFM52/2025-12-31/ESEF/SE/0/549300W9JLPW15XIFM52-2025-12-31-1-sv/reports/ixbrlviewer.html",
+        "filing": "549300W9JLPW15XIFM52-2025-12-31-ESEF-SE-0"
+      }
+    }
+  ],
+  "elements": {
+    "cash": ["ifrs-full:CashAndCashEquivalents"],
+    "total_equity": ["ifrs-full:Equity"],
+    "revenue": ["ifrs-full:RevenueFromContractsWithCustomers"],
+    "gross_profit": ["ifrs-full:GrossProfit"],
+    "ebit": ["ifrs-full:ProfitLossFromOperatingActivities"],
+    "profit_before_tax": ["ifrs-full:ProfitLossBeforeTax"],
+    "income_tax": ["ifrs-full:IncomeTaxExpenseContinuingOperations"],
+    "net_income_owners": ["ifrs-full:ProfitLossAttributableToOwnersOfParent"],
+    "shares_weighted_avg": ["ifrs-full:WeightedAverageShares"],
+    "eps_basic": ["ifrs-full:BasicEarningsLossPerShare"],
+    "eps_diluted": ["ifrs-full:DilutedEarningsLossPerShare"],
+    "cfo": ["ifrs-full:CashFlowsFromUsedInOperatingActivities"],
+    "capex_ppe": ["ifrs-full:PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities"],
+    "capex_intangibles": ["ifrs-full:PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities"],
+    "dividends_paid": ["ifrs-full:DividendsPaidClassifiedAsFinancingActivities"],
+    "dps": [
+      "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare"
+    ],
+    "total_assets": ["ifrs-full:Assets"],
+    "equity_owners": ["ifrs-full:EquityAttributableToOwnersOfParent"],
+    "borrowings_noncurrent": ["ifrs-full:LongtermBorrowings"],
+    "lease_liabilities_noncurrent": ["ifrs-full:NoncurrentLeaseLiabilities"],
+    "borrowings_current": ["ifrs-full:CurrentBorrowingsAndCurrentPortionOfNoncurrentBorrowings"],
+    "lease_liabilities_current": ["ifrs-full:CurrentLeaseLiabilities"]
+  },
+  "peers": [],
+  "calendar": null,
+  "holdings": null,
+  "dataNote": "Real figures from ESEF annual reports FY2022–FY2025 (filings.xbrl.org); R12 = FY2025 until quarterly extraction exists. Prices: last close 2026-12-11 and yearly average closes (Avanza). Mock mode: no live updates.",
+  "warnings": [
+    "Depreciation & amortisation is not tagged at group level, so EBITDA-based metrics are N/A until a mapping override exists (Milestone 5)."
+  ],
+  "notes": [
+    "FY2025 DPS derived from the proposed total dividend (9,500 MSEK) ÷ shares outstanding.",
+    "Shares outstanding derived as net income to owners ÷ basic EPS (approximate).",
+    "Depreciation & amortisation is not tagged at group level, so EBITDA-based metrics are N/A until a mapping override exists (Milestone 5)."
+  ]
+}

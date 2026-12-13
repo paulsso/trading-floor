@@ -2,9 +2,15 @@
   "name": "@tf/providers",
   "private": true,
   "version": "0.0.0",
-  "description": "DataProvider implementations (Datastore, Mock, Cached) and fixtures (Milestone 1+).",
+  "description": "DataProvider implementations (Datastore, Mock, Cached) and fixtures.",
   "type": "module",
   "exports": {
     ".": "./src/index.js"
+  },
+  "scripts": {
+    "build:fixtures": "node scripts/build-fixtures.js && prettier --write src/fixtures"
+  },
+  "dependencies": {
+    "@tf/core": "*"
   }
 }

@@ -26,7 +26,8 @@
     "test:coverage": "vitest run --coverage",
     "test:e2e": "playwright test",
     "pack:mcp": "npm pack --dry-run -w apps/mcp",
-    "prepare": "husky"
+    "prepare": "husky",
+    "analyze": "node scripts/analyze.js"
   },
   "lint-staged": {
     "*.js": [

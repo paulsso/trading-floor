@@ -1,0 +1,33 @@
+{
+  "_comment": "Fallback signal bands (spec §4.7 step 3). lowerIsCheaper metrics: below `cheap` = cheap, above `expensive` = expensive. higherIsCheaper metrics (yields, NAV discount): above `cheap` = cheap, below `expensive` = expensive. Calibrated sector bands from calibrate-bands (Milestone 6) take precedence.",
+  "default": {
+    "pe": { "cheap": 15, "expensive": 25 },
+    "earnings_yield": { "cheap": 0.067, "expensive": 0.04 },
+    "ev_ebitda": { "cheap": 10, "expensive": 15 },
+    "ev_ebit": { "cheap": 12, "expensive": 20 },
+    "ev_sales": { "cheap": 1, "expensive": 3 },
+    "ps": { "cheap": 1, "expensive": 3 },
+    "pb": { "cheap": 1, "expensive": 3 },
+    "p_fcf": { "cheap": 15, "expensive": 25 },
+    "fcf_yield": { "cheap": 0.05, "expensive": 0.02 },
+    "dividend_yield": { "cheap": 0.045, "expensive": 0.015 },
+    "p_nav": { "cheap": 0.85, "expensive": 1.0 },
+    "nav_discount": { "cheap": 0.15, "expensive": 0.0 },
+    "p_pme": { "cheap": 12, "expensive": 20 }
+  },
+  "sectors": {
+    "financials": {
+      "pe": { "cheap": 9, "expensive": 13 },
+      "pb": { "cheap": 0.8, "expensive": 1.5 },
+      "dividend_yield": { "cheap": 0.07, "expensive": 0.04 }
+    },
+    "real_estate": {
+      "pb": { "cheap": 0.7, "expensive": 1.1 }
+    },
+    "technology": {
+      "pe": { "cheap": 20, "expensive": 35 },
+      "ev_sales": { "cheap": 2, "expensive": 6 },
+      "ps": { "cheap": 2, "expensive": 6 }
+    }
+  }
+}

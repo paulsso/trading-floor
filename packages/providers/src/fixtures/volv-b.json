@@ -1,0 +1,222 @@
+{
+  "_note": "Real figures from ESEF annual reports FY2022–FY2025 (filings.xbrl.org); R12 = FY2025 until quarterly extraction exists. Prices: last close 2026-12-11 and yearly average closes (Avanza). Mock mode: no live updates.",
+  "entity": {
+    "id": "549300HGV012CNC8JD22",
+    "lei": "549300HGV012CNC8JD22",
+    "name": "AB Volvo",
+    "country": "SE",
+    "sectorId": "industrials",
+    "branchId": "heavy_vehicles"
+  },
+  "instruments": [
+    {
+      "id": "volv-b",
+      "ticker": "VOLV B",
+      "isin": "SE0000115446",
+      "shareClass": "B",
+      "currency": "SEK",
+      "type": "share",
+      "segment": "large",
+      "price": 341.1,
+      "previousClose": 341.6,
+      "priceDate": "2026-12-11",
+      "shares": null,
+      "votesPerShare": null,
+      "avgPrices": {
+        "2022": 179.32,
+        "2023": 218.7,
+        "2024": 273.02,
+        "2025": 281.13
+      }
+    },
+    {
+      "id": "volv-a",
+      "ticker": "VOLV A",
+      "isin": "SE0000115420",
+      "shareClass": "A",
+      "currency": "SEK",
+      "type": "share",
+      "segment": "large",
+      "price": 341.6,
+      "previousClose": 341.6,
+      "priceDate": "2026-12-11",
+      "shares": null,
+      "votesPerShare": null,
+      "avgPrices": {}
+    }
+  ],
+  "years": [
+    {
+      "fiscalYear": 2022,
+      "periodEnd": "2022-12-31",
+      "publishedAt": null,
+      "flows": {
+        "revenue": 473479000000,
+        "gross_profit": 111737000000,
+        "ebit": 45712000000,
+        "profit_before_tax": 45077000000,
+        "income_tax": 12108000000,
+        "net_income_owners": 32722000000,
+        "eps_basic": 16.09,
+        "eps_diluted": 16.09,
+        "cfo": 33244000000,
+        "capex_intangibles": 5390000000,
+        "dividends_paid": 26435000000
+      },
+      "instants": {
+        "cash": 83886000000,
+        "total_assets": 629064000000,
+        "equity_owners": 162717000000,
+        "total_equity": 166236000000,
+        "shares_outstanding": 2033685519
+      },
+      "source": {
+        "method": "xbrl",
+        "label": "ESEF annual report 2022",
+        "url": "https://filings.xbrl.org/549300HGV012CNC8JD22/2022-12-31/ESEF/SE/0/abvolvo-2022-12-31-sv/reports/ixbrlviewer.html",
+        "filing": "549300HGV012CNC8JD22-2022-12-31-ESEF-SE-0"
+      }
+    },
+    {
+      "fiscalYear": 2023,
+      "periodEnd": "2023-12-31",
+      "publishedAt": null,
+      "flows": {
+        "revenue": 552764000000,
+        "gross_profit": 149321000000,
+        "ebit": 66784000000,
+        "profit_before_tax": 66726000000,
+        "income_tax": 16794000000,
+        "net_income_owners": 49825000000,
+        "eps_basic": 24.5,
+        "eps_diluted": 24.5,
+        "cfo": 26675000000,
+        "capex_intangibles": 5278000000,
+        "dividends_paid": 28468000000,
+        "dps": 18
+      },
+      "instants": {
+        "cash": 83326000000,
+        "total_assets": 674068000000,
+        "equity_owners": 177791000000,
+        "total_equity": 180739000000,
+        "shares_outstanding": 2033673469
+      },
+      "source": {
+        "method": "xbrl",
+        "label": "ESEF annual report 2023",
+        "url": "https://filings.xbrl.org/549300HGV012CNC8JD22/2023-12-31/ESEF/SE/0/abvolvo-2023-12-31-en/reports/ixbrlviewer.html",
+        "filing": "549300HGV012CNC8JD22-2023-12-31-ESEF-SE-0"
+      }
+    },
+    {
+      "fiscalYear": 2024,
+      "periodEnd": "2024-12-31",
+      "publishedAt": null,
+      "flows": {
+        "revenue": 526816000000,
+        "gross_profit": 144049000000,
+        "ebit": 66611000000,
+        "profit_before_tax": 67210000000,
+        "income_tax": 16634000000,
+        "net_income_owners": 50389000000,
+        "eps_basic": 24.78,
+        "eps_diluted": 24.78,
+        "cfo": 46444000000,
+        "capex_intangibles": 4493000000,
+        "capex_ppe": 13892000000,
+        "dividends_paid": 36602000000
+      },
+      "instants": {
+        "cash": 85171000000,
+        "total_assets": 714564000000,
+        "equity_owners": 194049000000,
+        "total_equity": 197361000000,
+        "borrowings_current": 103752000000,
+        "borrowings_noncurrent": 159855000000,
+        "shares_outstanding": 2033454399
+      },
+      "source": {
+        "method": "xbrl",
+        "label": "ESEF annual report 2024",
+        "url": "https://filings.xbrl.org/549300HGV012CNC8JD22/2024-12-31/ESEF/SE/0/abvolvo-2024-12-31-sv/reports/ixbrlviewer.html",
+        "filing": "549300HGV012CNC8JD22-2024-12-31-ESEF-SE-0"
+      }
+    },
+    {
+      "fiscalYear": 2025,
+      "periodEnd": "2025-12-31",
+      "publishedAt": null,
+      "flows": {
+        "revenue": 479183000000,
+        "gross_profit": 116869000000,
+        "ebit": 48506000000,
+        "profit_before_tax": 47391000000,
+        "income_tax": 12685000000,
+        "net_income_owners": 34456000000,
+        "eps_basic": 16.94,
+        "eps_diluted": 16.94,
+        "cfo": 45595000000,
+        "capex_intangibles": 7786000000,
+        "capex_ppe": 18344000000,
+        "dividends_paid": 37619000000,
+        "dps": 13
+      },
+      "instants": {
+        "cash": 73361000000,
+        "total_assets": 648590000000,
+        "equity_owners": 178395000000,
+        "total_equity": 178477000000,
+        "borrowings_current": 110826000000,
+        "borrowings_noncurrent": 137234000000,
+        "shares_outstanding": 2034002361
+      },
+      "source": {
+        "method": "xbrl",
+        "label": "ESEF annual report 2025",
+        "url": "https://filings.xbrl.org/549300HGV012CNC8JD22/2025-12-31/ESEF/SE/0/abvolvo-2025-12-31-1-sv/reports/ixbrlviewer.html",
+        "filing": "549300HGV012CNC8JD22-2025-12-31-ESEF-SE-0"
+      }
+    }
+  ],
+  "elements": {
+    "cash": ["ifrs-full:CashAndCashEquivalents"],
+    "total_equity": ["ifrs-full:Equity"],
+    "revenue": ["ifrs-full:Revenue"],
+    "gross_profit": ["ifrs-full:GrossProfit"],
+    "ebit": ["ifrs-full:ProfitLossFromOperatingActivities"],
+    "profit_before_tax": ["ifrs-full:ProfitLossBeforeTax"],
+    "income_tax": ["ifrs-full:IncomeTaxExpenseContinuingOperations"],
+    "net_income_owners": ["ifrs-full:ProfitLossAttributableToOwnersOfParent"],
+    "eps_basic": ["ifrs-full:BasicEarningsLossPerShare"],
+    "eps_diluted": ["ifrs-full:DilutedEarningsLossPerShare"],
+    "total_assets": ["ifrs-full:Assets"],
+    "equity_owners": ["ifrs-full:EquityAttributableToOwnersOfParent"],
+    "bonds_noncurrent": ["ifrs-full:NoncurrentPortionOfNoncurrentBondsIssued"],
+    "bonds_current": ["ifrs-full:CurrentBondsIssuedAndCurrentPortionOfNoncurrentBondsIssued"],
+    "cfo": ["ifrs-full:CashFlowsFromUsedInOperatingActivities"],
+    "capex_intangibles": ["ifrs-full:PurchaseOfIntangibleAssetsClassifiedAsInvestingActivities"],
+    "dividends_paid": ["ifrs-full:DividendsPaidToEquityHoldersOfParentClassifiedAsFinancingActivities"],
+    "dps": [
+      "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare"
+    ],
+    "other_loans_noncurrent": ["abvolvo:OvrigaLanLangfristigSkuld"],
+    "other_loans_current": ["abvolvo:OvrigaLanKortfristigSkuld"],
+    "capex_ppe": ["abvolvo:InvesteringarIMateriellaAnlaggningstillgangar"]
+  },
+  "peers": [],
+  "calendar": null,
+  "holdings": null,
+  "dataNote": "Real figures from ESEF annual reports FY2022–FY2025 (filings.xbrl.org); R12 = FY2025 until quarterly extraction exists. Prices: last close 2026-12-11 and yearly average closes (Avanza). Mock mode: no live updates.",
+  "warnings": [
+    "Consolidated debt includes Volvo Financial Services' customer-finance funding, which inflates net debt and EV-based metrics.",
+    "Depreciation & amortisation is not tagged at group level, so EBITDA-based metrics are N/A until a mapping override exists (Milestone 5)."
+  ],
+  "notes": [
+    "Borrowings = bonds (IFRS elements) + other loans (abvolvo extension elements); FY2022–2023 other loans were not mapped, so debt is left empty for those years.",
+    "Consolidated debt includes Volvo Financial Services' customer-finance funding, which inflates net debt and EV-based metrics.",
+    "Lease liabilities are not tagged; total debt excludes leases.",
+    "Shares outstanding derived as net income to owners ÷ basic EPS (approximate).",
+    "Depreciation & amortisation is not tagged at group level, so EBITDA-based metrics are N/A until a mapping override exists (Milestone 5)."
+  ]
+}
