@@ -1,0 +1,23 @@
+{
+  "responseHeader":{
+    "status":0,
+    "QTime":0,
+    "params":{
+      "q":"*",
+      "fq":["file_type:DLTINS",
+        "publication_date:[2026-12-13T00:00:00Z TO 2026-12-13T23:59:59Z]"],
+      "rows":"10",
+      "wt":"json"}},
+  "response":{"numFound":1,"start":0,"numFoundExact":true,"docs":[
+      {
+        "_root_":"121890",
+        "id":"121890",
+        "published_instrument_file_id":"121890",
+        "file_name":"DLTINS_20261213_01of01.zip",
+        "file_type":"DLTINS",
+        "publication_date":"2026-12-13T00:00:00Z",
+        "download_link":"https://firds.esma.europa.eu/firds/DLTINS_20261213_01of01.zip",
+        "checksum":"417d9acb274b25009286838a06eea2de",
+        "_version_":1884425300507361337,
+        "timestamp":"2026-12-13T02:13:29.628Z"}]
+  }}

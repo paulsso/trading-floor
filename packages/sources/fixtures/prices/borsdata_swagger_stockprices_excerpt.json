@@ -1,0 +1,843 @@
+{
+ "_note": "Excerpt of https://apidoc.borsdata.se/swagger/v1/swagger.json fetched 2026-12-13 (HTTP 200, 115751 bytes); only stockprice/split paths and schemas kept",
+ "info": {
+  "title": "Borsdata API v1.0",
+  "description": "Get access to Nordic Stockmarket - Instruments, Reports and KPIs. </br>   \r\n                For Nordic Market you need Pro membership.\r\n                </br>\r\n                API BaseUrl is : https://apiservice.borsdata.se  </br> \r\n                On  GitHub you find test-client, Wiki and Tickets </br>  \r\n                https://github.com/Borsdata-Sweden </br> ",
+  "version": "1.0"
+ },
+ "servers": [
+  {
+   "url": "https://apiservice.borsdata.se/"
+  }
+ ],
+ "paths": {
+  "/v1/instruments/{insid}/stockprices": {
+   "get": {
+    "tags": [
+     "StockPrices"
+    ],
+    "summary": "Returns StockPrice for Instrument. 10 year default.  ",
+    "description": "Returns StockPrice for Instrument. <br />  Error code: NOT_EXIST, NOT_ACTIVE, NO_GLOBAL_ACCESS <br/> https://github.com/Borsdata-Sweden/API/wiki/Stockprice ",
+    "operationId": "stockpricesv1",
+    "parameters": [
+     {
+      "name": "insid",
+      "in": "path",
+      "description": "Instrument Id",
+      "required": true,
+      "schema": {
+       "type": "integer",
+       "format": "int32"
+      }
+     },
+     {
+      "name": "authKey",
+      "in": "query",
+      "description": "API Authentication Key",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "default": "APIKEY"
+      }
+     },
+     {
+      "name": "from",
+      "in": "query",
+      "description": "Date From. yyyy-MM-dd (2002-02-01)",
+      "schema": {
+       "type": "string",
+       "format": "date-time"
+      }
+     },
+     {
+      "name": "to",
+      "in": "query",
+      "description": "Date To. yyyy-MM-dd (2022-02-01)",
+      "schema": {
+       "type": "string",
+       "format": "date-time"
+      }
+     },
+     {
+      "name": "maxCount",
+      "in": "query",
+      "description": "Max Year Count. Max 20.)",
+      "schema": {
+       "type": "string",
+       "default": "20"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/StockPricesRespV1"
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "Bad Request",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/ProblemDetails"
+        }
+       }
+      }
+     },
+     "401": {
+      "description": "Unauthorized",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/ProblemDetails"
+        }
+       }
+      }
+     },
+     "404": {
+      "description": "Not Found",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/ProblemDetails"
+        }
+       }
+      }
+     },
+     "418": {
+      "description": "No Global access"
+     }
+    }
+   }
+  },
+  "/v1/instruments/stockprices/last": {
+   "get": {
+    "tags": [
+     "StockPrices. Get Lastvalues"
+    ],
+    "summary": "Returns Last StockPrices for all Instruments. Only Nordic(Pro).",
+    "description": "Returns Last StockPrice for all Instrument. Only Nordic(Pro). <br/> https://github.com/Borsdata-Sweden/API/wiki/Stockprice",
+    "operationId": "stockpriceslastv1",
+    "parameters": [
+     {
+      "name": "authKey",
+      "in": "query",
+      "description": "API Authentication Key",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "default": "APIKEY"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/StockPricesLastRespV1"
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "Bad Request",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/ProblemDetails"
+        }
+       }
+      }
+     },
+     "401": {
+      "description": "Unauthorized",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/ProblemDetails"
+        }
+       }
+      }
+     },
+     "404": {
+      "description": "Not Found",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/ProblemDetails"
+        }
+       }
+      }
+     },
+     "418": {
+      "description": "No Global access"
+     }
+    }
+   }
+  },
+  "/v1/instruments/stockprices/global/last": {
+   "get": {
+    "tags": [
+     "StockPrices. Get Lastvalues"
+    ],
+    "summary": "Returns Last/Latest StockPrices for all Global Instruments.  Only Global(Pro+).",
+    "description": "Returns Last/Latest StockPrice for all Global Instrument. Only Global(Pro+). <br/> https://github.com/Borsdata-Sweden/API/wiki/Stockprice",
+    "operationId": "stockpricesgloballastv1",
+    "parameters": [
+     {
+      "name": "authKey",
+      "in": "query",
+      "description": "API Authentication Key",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "default": "APIKEY"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/StockPricesGlobalLastRespV1"
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "Bad Request",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/ProblemDetails"
+        }
+       }
+      }
+     },
+     "401": {
+      "description": "Unauthorized",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/ProblemDetails"
+        }
+       }
+      }
+     },
+     "404": {
+      "description": "Not Found",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/ProblemDetails"
+        }
+       }
+      }
+     },
+     "418": {
+      "description": "No Global access"
+     }
+    }
+   }
+  },
+  "/v1/instruments/stockprices/date": {
+   "get": {
+    "tags": [
+     "StockPrices. Get list by date"
+    ],
+    "summary": "Returns one StockPrice for each Instrument for a specific date.  Only Nordic(Pro).",
+    "description": "Returns one StockPrice for each Instrument for a specific date.  Only Nordic(Pro). <br/> https://github.com/Borsdata-Sweden/API/wiki/Stockprice",
+    "operationId": "stockpricesdatev1",
+    "parameters": [
+     {
+      "name": "authKey",
+      "in": "query",
+      "description": "API Authentication Key",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "default": "APIKEY"
+      }
+     },
+     {
+      "name": "date",
+      "in": "query",
+      "description": "Date. yyyy-MM-dd",
+      "schema": {
+       "type": "string",
+       "format": "date-time"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/StockPricesDateRespV1"
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "Bad Request",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/ProblemDetails"
+        }
+       }
+      }
+     },
+     "401": {
+      "description": "Unauthorized",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/ProblemDetails"
+        }
+       }
+      }
+     },
+     "404": {
+      "description": "Not Found",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/ProblemDetails"
+        }
+       }
+      }
+     },
+     "418": {
+      "description": "No Global access"
+     }
+    }
+   }
+  },
+  "/v1/instruments/stockprices/global/date": {
+   "get": {
+    "tags": [
+     "StockPrices. Get list by date"
+    ],
+    "summary": "Returns one StockPrice for each global Instrument for a specific date. Only Global(Pro+).",
+    "description": "Returns one StockPrice for each global Instrument for a specific date. Only Global(Pro+). <br/> https://github.com/Borsdata-Sweden/API/wiki/Stockprice",
+    "operationId": "stockpricesglobaldatev1",
+    "parameters": [
+     {
+      "name": "authKey",
+      "in": "query",
+      "description": "API Authentication Key",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "default": "APIKEY"
+      }
+     },
+     {
+      "name": "date",
+      "in": "query",
+      "description": "Date. yyyy-MM-dd",
+      "schema": {
+       "type": "string",
+       "format": "date-time"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/StockPricesGlobalDateRespV1"
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "Bad Request",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/ProblemDetails"
+        }
+       }
+      }
+     },
+     "401": {
+      "description": "Unauthorized",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/ProblemDetails"
+        }
+       }
+      }
+     },
+     "404": {
+      "description": "Not Found",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/ProblemDetails"
+        }
+       }
+      }
+     },
+     "418": {
+      "description": "No Global access"
+     }
+    }
+   }
+  },
+  "/v1/instruments/stockprices": {
+   "get": {
+    "tags": [
+     "StockPrices"
+    ],
+    "summary": "Instrument Array. Returns StockPrice for list of Instruments. (Max 50 instruments).",
+    "description": "Instrument Array. Returns StockPrices for Instruments. <br />  Error code: NOT_EXIST, NOT_ACTIVE, NO_GLOBAL_ACCESS <br/> https://github.com/Borsdata-Sweden/API/wiki/Stockprice",
+    "operationId": "stockpricesarrayv1",
+    "parameters": [
+     {
+      "name": "instList",
+      "in": "query",
+      "description": "Comma separated list. Like &instList=97,3,6,10214 (Max 50)",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "default": "3,97,6,10214"
+      }
+     },
+     {
+      "name": "authKey",
+      "in": "query",
+      "description": "API Authentication Key",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "default": "APIKEY"
+      }
+     },
+     {
+      "name": "from",
+      "in": "query",
+      "description": "Date From. yyyy-MM-dd (2010-02-01)",
+      "schema": {
+       "type": "string",
+       "format": "date-time"
+      }
+     },
+     {
+      "name": "to",
+      "in": "query",
+      "description": "Date To. yyyy-MM-dd  (2022-02-01)",
+      "schema": {
+       "type": "string",
+       "format": "date-time"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/StockPricesArrayRespV1"
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "Bad Request",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/ProblemDetails"
+        }
+       }
+      }
+     },
+     "401": {
+      "description": "Unauthorized",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/ProblemDetails"
+        }
+       }
+      }
+     },
+     "404": {
+      "description": "Not Found",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/ProblemDetails"
+        }
+       }
+      }
+     },
+     "418": {
+      "description": "No Global access"
+     }
+    }
+   }
+  },
+  "/v1/instruments/StockSplits": {
+   "get": {
+    "tags": [
+     "StockSplits"
+    ],
+    "summary": "Returns Stock Splits for Nordic Instruments. Max 1 Year",
+    "description": "Returns Stock Splits for Nordic Instruments. Max 1 Year",
+    "operationId": "StockSplitsv1",
+    "parameters": [
+     {
+      "name": "authKey",
+      "in": "query",
+      "description": "API Authentication Key",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "default": "APIKEY"
+      }
+     },
+     {
+      "name": "from",
+      "in": "query",
+      "description": "Date From. yyyy-MM-dd (2010-02-01)",
+      "schema": {
+       "type": "string",
+       "format": "date-time"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "OK",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/StockSplitRespV1"
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "Bad Request",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/ProblemDetails"
+        }
+       }
+      }
+     },
+     "401": {
+      "description": "Unauthorized",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/ProblemDetails"
+        }
+       }
+      }
+     },
+     "404": {
+      "description": "Not Found",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/ProblemDetails"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "schemas": {
+  "StockPriceDateV1": {
+   "type": "object",
+   "properties": {
+    "i": {
+     "type": "integer",
+     "description": "Date",
+     "format": "int64"
+    },
+    "d": {
+     "type": "string",
+     "description": "Date",
+     "nullable": true
+    },
+    "h": {
+     "type": "number",
+     "description": "Highest Price",
+     "format": "double",
+     "nullable": true
+    },
+    "l": {
+     "type": "number",
+     "description": "Lowest Price",
+     "format": "double",
+     "nullable": true
+    },
+    "c": {
+     "type": "number",
+     "description": "Closing Price",
+     "format": "double"
+    },
+    "o": {
+     "type": "number",
+     "description": "Opening Price",
+     "format": "double",
+     "nullable": true
+    },
+    "v": {
+     "type": "integer",
+     "description": "Total Volume",
+     "format": "int64",
+     "nullable": true
+    }
+   },
+   "additionalProperties": false
+  },
+  "StockPriceFullV1": {
+   "type": "object",
+   "properties": {
+    "i": {
+     "type": "integer",
+     "description": "Date",
+     "format": "int64"
+    },
+    "d": {
+     "type": "string",
+     "description": "Date",
+     "nullable": true
+    },
+    "h": {
+     "type": "number",
+     "description": "Highest Price",
+     "format": "double",
+     "nullable": true
+    },
+    "l": {
+     "type": "number",
+     "description": "Lowest Price",
+     "format": "double",
+     "nullable": true
+    },
+    "c": {
+     "type": "number",
+     "description": "Closing Price",
+     "format": "double"
+    },
+    "o": {
+     "type": "number",
+     "description": "Opening Price",
+     "format": "double",
+     "nullable": true
+    },
+    "v": {
+     "type": "integer",
+     "description": "Total Volume",
+     "format": "int64",
+     "nullable": true
+    }
+   },
+   "additionalProperties": false
+  },
+  "StockPriceV1": {
+   "type": "object",
+   "properties": {
+    "d": {
+     "type": "string",
+     "description": "Date",
+     "nullable": true
+    },
+    "h": {
+     "type": "number",
+     "description": "Highest Price",
+     "format": "double",
+     "nullable": true
+    },
+    "l": {
+     "type": "number",
+     "description": "Lowest Price",
+     "format": "double",
+     "nullable": true
+    },
+    "c": {
+     "type": "number",
+     "description": "Closing Price",
+     "format": "double"
+    },
+    "o": {
+     "type": "number",
+     "description": "Opening Price",
+     "format": "double",
+     "nullable": true
+    },
+    "v": {
+     "type": "integer",
+     "description": "Total Volume",
+     "format": "int64",
+     "nullable": true
+    }
+   },
+   "additionalProperties": false
+  },
+  "StockPricesArrayRespListV1": {
+   "type": "object",
+   "properties": {
+    "instrument": {
+     "type": "integer",
+     "format": "int64"
+    },
+    "error": {
+     "type": "string",
+     "nullable": true
+    },
+    "stockPricesList": {
+     "type": "array",
+     "items": {
+      "$ref": "#/components/schemas/StockPriceV1"
+     },
+     "nullable": true
+    }
+   },
+   "additionalProperties": false
+  },
+  "StockPricesArrayRespV1": {
+   "type": "object",
+   "properties": {
+    "stockPricesArrayList": {
+     "type": "array",
+     "items": {
+      "$ref": "#/components/schemas/StockPricesArrayRespListV1"
+     },
+     "nullable": true
+    }
+   },
+   "additionalProperties": false
+  },
+  "StockPricesDateRespV1": {
+   "type": "object",
+   "properties": {
+    "stockPricesList": {
+     "type": "array",
+     "items": {
+      "$ref": "#/components/schemas/StockPriceDateV1"
+     },
+     "nullable": true
+    }
+   },
+   "additionalProperties": false
+  },
+  "StockPricesGlobalDateRespV1": {
+   "type": "object",
+   "properties": {
+    "stockPricesList": {
+     "type": "array",
+     "items": {
+      "$ref": "#/components/schemas/StockPriceDateV1"
+     },
+     "nullable": true
+    }
+   },
+   "additionalProperties": false
+  },
+  "StockPricesGlobalLastRespV1": {
+   "type": "object",
+   "properties": {
+    "stockPricesList": {
+     "type": "array",
+     "items": {
+      "$ref": "#/components/schemas/StockPriceFullV1"
+     },
+     "nullable": true
+    }
+   },
+   "additionalProperties": false
+  },
+  "StockPricesLastRespV1": {
+   "type": "object",
+   "properties": {
+    "stockPricesList": {
+     "type": "array",
+     "items": {
+      "$ref": "#/components/schemas/StockPriceFullV1"
+     },
+     "nullable": true
+    }
+   },
+   "additionalProperties": false
+  },
+  "StockPricesRespV1": {
+   "type": "object",
+   "properties": {
+    "instrument": {
+     "type": "integer",
+     "format": "int64"
+    },
+    "stockPricesList": {
+     "type": "array",
+     "items": {
+      "$ref": "#/components/schemas/StockPriceV1"
+     },
+     "nullable": true
+    }
+   },
+   "additionalProperties": false
+  },
+  "StockSplitRespV1": {
+   "type": "object",
+   "properties": {
+    "stockSplitList": {
+     "type": "array",
+     "items": {
+      "$ref": "#/components/schemas/StockSplitV1"
+     },
+     "nullable": true
+    }
+   },
+   "additionalProperties": false
+  },
+  "StockSplitV1": {
+   "type": "object",
+   "properties": {
+    "instrumentId": {
+     "type": "integer",
+     "format": "int64"
+    },
+    "splitType": {
+     "type": "string",
+     "nullable": true
+    },
+    "ratio": {
+     "type": "string",
+     "nullable": true
+    },
+    "splitDate": {
+     "type": "string",
+     "format": "date-time"
+    }
+   },
+   "additionalProperties": false
+  }
+ }
+}
