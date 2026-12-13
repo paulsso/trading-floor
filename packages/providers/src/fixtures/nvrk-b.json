@@ -1,0 +1,189 @@
+{
+  "_note": "Fictional company: invented numbers for development and tests only.",
+  "entity": {
+    "id": "mock-nvrk-b",
+    "lei": null,
+    "name": "Nordverk Industri AB",
+    "country": "SE",
+    "sectorId": "industrials",
+    "branchId": "machinery"
+  },
+  "instruments": [
+    {
+      "id": "nvrk-b",
+      "ticker": "NVRK B",
+      "isin": null,
+      "shareClass": "B",
+      "currency": "SEK",
+      "type": "share",
+      "segment": "large",
+      "price": 276,
+      "previousClose": 273.81,
+      "priceDate": "2026-12-11",
+      "shares": null,
+      "votesPerShare": null,
+      "avgPrices": {
+        "2022": 162,
+        "2023": 206.8,
+        "2024": 236.5,
+        "2025": 241.5
+      }
+    }
+  ],
+  "years": [
+    {
+      "fiscalYear": 2022,
+      "periodEnd": "2022-12-31",
+      "publishedAt": "2023-02-12",
+      "flows": {
+        "revenue": 90000000000,
+        "ebit": 14282115869,
+        "depreciation_amortisation": 3600000000,
+        "profit_before_tax": 13602015113,
+        "income_tax": 2802015113,
+        "net_income_owners": 10800000000,
+        "eps_basic": 9,
+        "cfo": 15300000000,
+        "capex_ppe": 3600000000,
+        "capex_intangibles": 720000000,
+        "dps": 4.5
+      },
+      "instants": {
+        "cash": 9000000000,
+        "total_assets": 77220000000,
+        "total_liabilities": 27720000000,
+        "total_equity": 49500000000,
+        "equity_owners": 48510000000,
+        "borrowings_current": 5940000000,
+        "borrowings_noncurrent": 11880000000,
+        "lease_liabilities": 1980000000,
+        "shares_outstanding": 1200000000
+      },
+      "source": {
+        "method": "mock",
+        "label": "Fictional annual report 2022",
+        "url": null,
+        "filing": null
+      }
+    },
+    {
+      "fiscalYear": 2023,
+      "periodEnd": "2023-12-31",
+      "publishedAt": "2024-02-12",
+      "flows": {
+        "revenue": 95400000000,
+        "ebit": 16400629723,
+        "depreciation_amortisation": 3816000000,
+        "profit_before_tax": 15619647355,
+        "income_tax": 3217647355,
+        "net_income_owners": 12402000000,
+        "eps_basic": 10.34,
+        "cfo": 16218000000,
+        "capex_ppe": 3816000000,
+        "capex_intangibles": 763200000,
+        "dps": 5.17
+      },
+      "instants": {
+        "cash": 9540000000,
+        "total_assets": 85127328000,
+        "total_liabilities": 30558528000,
+        "total_equity": 54568800000,
+        "equity_owners": 53477424000,
+        "borrowings_current": 6548256000,
+        "borrowings_noncurrent": 13096512000,
+        "lease_liabilities": 2182752000,
+        "shares_outstanding": 1200000000
+      },
+      "source": {
+        "method": "mock",
+        "label": "Fictional annual report 2023",
+        "url": null,
+        "filing": null
+      }
+    },
+    {
+      "fiscalYear": 2024,
+      "periodEnd": "2024-12-31",
+      "publishedAt": "2025-02-12",
+      "flows": {
+        "revenue": 99216000000,
+        "ebit": 17056654912,
+        "depreciation_amortisation": 3968640000,
+        "profit_before_tax": 16244433249,
+        "income_tax": 3346353249,
+        "net_income_owners": 12898080000,
+        "eps_basic": 10.75,
+        "cfo": 16866720000,
+        "capex_ppe": 3968640000,
+        "capex_intangibles": 793728000,
+        "dps": 5.37
+      },
+      "instants": {
+        "cash": 9921600000,
+        "total_assets": 91937514240,
+        "total_liabilities": 33003210240,
+        "total_equity": 58934304000,
+        "equity_owners": 57755617920,
+        "borrowings_current": 7072116480,
+        "borrowings_noncurrent": 14144232960,
+        "lease_liabilities": 2357372160,
+        "shares_outstanding": 1200000000
+      },
+      "source": {
+        "method": "mock",
+        "label": "Fictional annual report 2024",
+        "url": null,
+        "filing": null
+      }
+    },
+    {
+      "fiscalYear": 2025,
+      "periodEnd": "2025-12-31",
+      "publishedAt": "2026-02-12",
+      "flows": {
+        "revenue": 102192480000,
+        "ebit": 18244060504,
+        "depreciation_amortisation": 4087699200,
+        "profit_before_tax": 17375295718,
+        "income_tax": 3579310918,
+        "net_income_owners": 13795984800,
+        "eps_basic": 11.5,
+        "cfo": 17372721600,
+        "capex_ppe": 4087699200,
+        "capex_intangibles": 817539840,
+        "dps": 5.75
+      },
+      "instants": {
+        "cash": 10219248000,
+        "total_assets": 98202885581,
+        "total_liabilities": 35252317901,
+        "total_equity": 62950567680,
+        "equity_owners": 61691556326,
+        "borrowings_current": 7554068122,
+        "borrowings_noncurrent": 15108136243,
+        "lease_liabilities": 2518022707,
+        "shares_outstanding": 1200000000
+      },
+      "source": {
+        "method": "mock",
+        "label": "Fictional annual report 2025",
+        "url": null,
+        "filing": null
+      }
+    }
+  ],
+  "elements": {},
+  "peers": ["mask-a", "tryk-b", "verk"],
+  "calendar": {
+    "nextReport": "2027-02-04",
+    "nextExDividend": "2027-04-28"
+  },
+  "holdings": {
+    "insider": [],
+    "shorts": [],
+    "shareCounts": []
+  },
+  "dataNote": "Fictional company: invented numbers for development and tests only.",
+  "warnings": [],
+  "notes": []
+}

@@ -1,7 +1,9 @@
 // @ts-check
 /**
- * @tf/providers: DataProvider implementations: MockProvider (fixtures, the
- * default in dev/tests/CI), DatastoreProvider and CachedProvider (spec §4.1).
- * Built from Milestone 1.
+ * @tf/providers: DataProvider implementations. MockProvider (fixtures) is the
+ * default in dev, tests and CI; DatastoreProvider arrives in Milestone 6.
  */
-export {};
+export { DataProvider } from './DataProvider.js';
+export { MockProvider } from './MockProvider.js';
+export { CachedProvider } from './CachedProvider.js';
+export { FIXTURES } from './fixtures/index.js';

@@ -1,0 +1,193 @@
+{
+  "_note": "Fictional company: invented numbers for development and tests only.",
+  "entity": {
+    "id": "mock-invh-b",
+    "lei": null,
+    "name": "Investa Holding AB",
+    "country": "SE",
+    "sectorId": "financials",
+    "branchId": "investment_companies"
+  },
+  "instruments": [
+    {
+      "id": "invh-b",
+      "ticker": "INVH B",
+      "isin": null,
+      "shareClass": "B",
+      "currency": "SEK",
+      "type": "share",
+      "segment": "large",
+      "price": 291.44,
+      "previousClose": 290.57,
+      "priceDate": "2026-12-11",
+      "shares": null,
+      "votesPerShare": null,
+      "avgPrices": {
+        "2022": 288,
+        "2023": 336.6,
+        "2024": 337.92,
+        "2025": 327.87
+      }
+    }
+  ],
+  "years": [
+    {
+      "fiscalYear": 2022,
+      "periodEnd": "2022-12-31",
+      "publishedAt": "2023-02-12",
+      "flows": {
+        "revenue": 12000000000,
+        "ebit": 14282115869,
+        "depreciation_amortisation": 480000000,
+        "profit_before_tax": 13602015113,
+        "income_tax": 2802015113,
+        "net_income_owners": 10800000000,
+        "eps_basic": 36,
+        "cfo": 3600000000,
+        "capex_ppe": 12000000,
+        "capex_intangibles": 2400000,
+        "dps": 9
+      },
+      "instants": {
+        "cash": 6000000000,
+        "total_assets": 123120000000,
+        "total_liabilities": 15120000000,
+        "total_equity": 108000000000,
+        "equity_owners": 105840000000,
+        "borrowings_current": 3240000000,
+        "borrowings_noncurrent": 6480000000,
+        "lease_liabilities": 1080000000,
+        "shares_outstanding": 300000000,
+        "nav_per_share": 317.59
+      },
+      "source": {
+        "method": "mock",
+        "label": "Fictional annual report 2022",
+        "url": null,
+        "filing": null
+      }
+    },
+    {
+      "fiscalYear": 2023,
+      "periodEnd": "2023-12-31",
+      "publishedAt": "2024-02-12",
+      "flows": {
+        "revenue": 13200000000,
+        "ebit": 14837531486,
+        "depreciation_amortisation": 528000000,
+        "profit_before_tax": 14130982368,
+        "income_tax": 2910982368,
+        "net_income_owners": 11220000000,
+        "eps_basic": 37.4,
+        "cfo": 3960000000,
+        "capex_ppe": 13200000,
+        "capex_intangibles": 2640000,
+        "dps": 9.35
+      },
+      "instants": {
+        "cash": 6600000000,
+        "total_assets": 140849280000,
+        "total_liabilities": 17297280000,
+        "total_equity": 123552000000,
+        "equity_owners": 121080960000,
+        "borrowings_current": 3706560000,
+        "borrowings_noncurrent": 7413120000,
+        "lease_liabilities": 1235520000,
+        "shares_outstanding": 300000000,
+        "nav_per_share": 336.28
+      },
+      "source": {
+        "method": "mock",
+        "label": "Fictional annual report 2023",
+        "url": null,
+        "filing": null
+      }
+    },
+    {
+      "fiscalYear": 2024,
+      "periodEnd": "2024-12-31",
+      "publishedAt": "2025-02-12",
+      "flows": {
+        "revenue": 10560000000,
+        "ebit": 11171788413,
+        "depreciation_amortisation": 422400000,
+        "profit_before_tax": 10639798489,
+        "income_tax": 2191798489,
+        "net_income_owners": 8448000000,
+        "eps_basic": 28.16,
+        "cfo": 3168000000,
+        "capex_ppe": 10560000,
+        "capex_intangibles": 2112000,
+        "dps": 7.04
+      },
+      "instants": {
+        "cash": 5280000000,
+        "total_assets": 117013248000,
+        "total_liabilities": 14370048000,
+        "total_equity": 102643200000,
+        "equity_owners": 100590336000,
+        "borrowings_current": 3079296000,
+        "borrowings_noncurrent": 6158592000,
+        "lease_liabilities": 1026432000,
+        "shares_outstanding": 300000000,
+        "nav_per_share": 354.96
+      },
+      "source": {
+        "method": "mock",
+        "label": "Fictional annual report 2024",
+        "url": null,
+        "filing": null
+      }
+    },
+    {
+      "fiscalYear": 2025,
+      "periodEnd": "2025-12-31",
+      "publishedAt": "2026-02-12",
+      "flows": {
+        "revenue": 12144000000,
+        "ebit": 14453501259,
+        "depreciation_amortisation": 485760000,
+        "profit_before_tax": 13765239295,
+        "income_tax": 2835639295,
+        "net_income_owners": 10929600000,
+        "eps_basic": 36.43,
+        "cfo": 3643200000,
+        "capex_ppe": 12144000,
+        "capex_intangibles": 2428800,
+        "dps": 9.11
+      },
+      "instants": {
+        "cash": 6072000000,
+        "total_assets": 139549132800,
+        "total_liabilities": 17137612800,
+        "total_equity": 122411520000,
+        "equity_owners": 119963289600,
+        "borrowings_current": 3672345600,
+        "borrowings_noncurrent": 7344691200,
+        "lease_liabilities": 1224115200,
+        "shares_outstanding": 300000000,
+        "nav_per_share": 373.64
+      },
+      "source": {
+        "method": "mock",
+        "label": "Fictional annual report 2025",
+        "url": null,
+        "filing": null
+      }
+    }
+  ],
+  "elements": {},
+  "peers": [],
+  "calendar": {
+    "nextReport": "2027-02-04",
+    "nextExDividend": "2027-04-28"
+  },
+  "holdings": {
+    "insider": [],
+    "shorts": [],
+    "shareCounts": []
+  },
+  "dataNote": "Fictional company: invented numbers for development and tests only.",
+  "warnings": [],
+  "notes": []
+}

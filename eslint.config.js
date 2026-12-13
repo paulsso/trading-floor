@@ -18,7 +18,7 @@ export default [
   },
   js.configs.recommended,
   {
-    languageOptions: { ecmaVersion: 2022, sourceType: 'module', globals: { ...globals.node } },
+    languageOptions: { ecmaVersion: 'latest', sourceType: 'module', globals: { ...globals.node } },
     rules: {
       'no-unused-vars': ['error', { argsIgnorePattern: '^_' }],
       eqeqeq: ['error', 'always'],
@@ -30,7 +30,7 @@ export default [
     languageOptions: { globals: { ...globals.browser } },
   },
   {
-    files: ['apps/*/bin/**/*.js', 'scripts/**/*.js'],
+    files: ['apps/*/bin/**/*.js', 'scripts/**/*.js', 'packages/*/scripts/**/*.js'],
     rules: { 'no-console': 'off' },
   },
   // Spec §2.3: packages/core is pure: no DOM, network, filesystem, DB or Date.now().
