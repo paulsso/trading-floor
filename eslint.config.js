@@ -4,7 +4,17 @@ import globals from 'globals';
 import prettier from 'eslint-config-prettier';
 
 export default [
-  { ignores: ['dist/', 'coverage/', 'node_modules/', 'playwright-report/', 'test-results/', '.claude/'] },
+  {
+    ignores: [
+      'dist/',
+      'coverage/',
+      'node_modules/',
+      'playwright-report/',
+      'test-results/',
+      '.claude/',
+      '.cache/',
+    ],
+  },
   js.configs.recommended,
   {
     languageOptions: {
@@ -19,11 +29,11 @@ export default [
     },
   },
   {
-    files: ['server/**/*.js', '*.config.js', 'tests/**/*.js'],
+    files: ['server/**/*.js', 'scripts/**/*.js', '*.config.js', 'tests/**/*.js'],
     languageOptions: { globals: { ...globals.node } },
   },
   {
-    files: ['server/**/*.js'],
+    files: ['server/**/*.js', 'scripts/**/*.js'],
     rules: { 'no-console': 'off' },
   },
   prettier,

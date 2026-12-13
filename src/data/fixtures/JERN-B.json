@@ -1,0 +1,786 @@
+{
+  "_comment": "FICTIONAL company. Synthetic mock data for development and tests only.",
+  "quote": {
+    "ticker": "JERN B",
+    "price": 28.98,
+    "previousClose": 29.3,
+    "change": -0.32,
+    "changePercent": -0.0109,
+    "currency": "SEK",
+    "asOf": "2026-12-11"
+  },
+  "profile": {
+    "ticker": "JERN B",
+    "name": "Järnvägs Stål Oy AB",
+    "sector": "Materials",
+    "industry": "Steel",
+    "exchange": "Stockholm",
+    "country": "Sweden",
+    "currency": "SEK",
+    "reportCurrency": "EUR"
+  },
+  "statements": {
+    "annual": [
+      {
+        "period": "annual",
+        "fiscalQuarter": null,
+        "endDate": "2016-12-31",
+        "reportDate": "2017-02-10",
+        "fiscalYear": 2016,
+        "revenue": 15714285714,
+        "ebitda": 2377034358,
+        "ebit": 1748462929,
+        "pretaxIncome": 1591320072,
+        "netIncome": 1257142857,
+        "eps": 2.29,
+        "dividendsPerShare": 1.03,
+        "sharesOutstanding": 550000000,
+        "totalDebt": 3457142857,
+        "cashAndEquivalents": 1257142857,
+        "totalEquity": 8642857143,
+        "totalAssets": 13915000000,
+        "operatingCashFlow": 2042857143,
+        "capex": -550000000,
+        "freeCashFlow": 1492857143
+      },
+      {
+        "period": "annual",
+        "fiscalQuarter": null,
+        "endDate": "2017-12-31",
+        "reportDate": "2018-02-10",
+        "fiscalYear": 2017,
+        "revenue": 16264285714,
+        "ebitda": 2460230561,
+        "ebit": 1809659132,
+        "pretaxIncome": 1647016275,
+        "netIncome": 1301142857,
+        "eps": 2.37,
+        "dividendsPerShare": 1.06,
+        "sharesOutstanding": 550000000,
+        "totalDebt": 3685487143,
+        "cashAndEquivalents": 1301142857,
+        "totalEquity": 9213717857,
+        "totalAssets": 14834085750,
+        "operatingCashFlow": 2114357143,
+        "capex": -569250000,
+        "freeCashFlow": 1545107143
+      },
+      {
+        "period": "annual",
+        "fiscalQuarter": null,
+        "endDate": "2018-12-31",
+        "reportDate": "2019-02-10",
+        "fiscalYear": 2018,
+        "revenue": 16833535714,
+        "ebitda": 2546338630,
+        "ebit": 1872997202,
+        "pretaxIncome": 1704661844,
+        "netIncome": 1346682857,
+        "eps": 2.45,
+        "dividendsPerShare": 1.1,
+        "sharesOutstanding": 550000000,
+        "totalDebt": 3925580529,
+        "cashAndEquivalents": 1346682857,
+        "totalEquity": 9813951321,
+        "totalAssets": 15800461627,
+        "operatingCashFlow": 2188359643,
+        "capex": -589173750,
+        "freeCashFlow": 1599185893
+      },
+      {
+        "period": "annual",
+        "fiscalQuarter": null,
+        "endDate": "2019-12-31",
+        "reportDate": "2020-02-10",
+        "fiscalYear": 2019,
+        "revenue": 17422709464,
+        "ebitda": 2635460482,
+        "ebit": 1938552104,
+        "pretaxIncome": 1764325009,
+        "netIncome": 1393816757,
+        "eps": 2.53,
+        "dividendsPerShare": 1.14,
+        "sharesOutstanding": 550000000,
+        "totalDebt": 4177965730,
+        "cashAndEquivalents": 1393816757,
+        "totalEquity": 10444914324,
+        "totalAssets": 16816312061,
+        "operatingCashFlow": 2264952230,
+        "capex": -609794831,
+        "freeCashFlow": 1655157399
+      },
+      {
+        "period": "annual",
+        "fiscalQuarter": null,
+        "endDate": "2020-12-31",
+        "reportDate": "2021-02-10",
+        "fiscalYear": 2020,
+        "revenue": 18032504296,
+        "ebitda": 2727701599,
+        "ebit": 2006401427,
+        "pretaxIncome": 1826076384,
+        "netIncome": 1442600344,
+        "eps": 2.62,
+        "dividendsPerShare": 1.18,
+        "sharesOutstanding": 550000000,
+        "totalDebt": 4443209058,
+        "cashAndEquivalents": 1442600344,
+        "totalEquity": 11108022646,
+        "totalAssets": 17883916460,
+        "operatingCashFlow": 2344225558,
+        "capex": -631137650,
+        "freeCashFlow": 1713087908
+      },
+      {
+        "period": "annual",
+        "fiscalQuarter": null,
+        "endDate": "2021-12-31",
+        "reportDate": "2022-02-10",
+        "fiscalYear": 2021,
+        "revenue": 18663641946,
+        "ebitda": 2823171155,
+        "ebit": 2076625477,
+        "pretaxIncome": 1889989058,
+        "netIncome": 1493091356,
+        "eps": 2.71,
+        "dividendsPerShare": 1.22,
+        "sharesOutstanding": 550000000,
+        "totalDebt": 4721901412,
+        "cashAndEquivalents": 1493091356,
+        "totalEquity": 11804753531,
+        "totalAssets": 19005653185,
+        "operatingCashFlow": 2426273453,
+        "capex": -653227468,
+        "freeCashFlow": 1773045985
+      },
+      {
+        "period": "annual",
+        "fiscalQuarter": null,
+        "endDate": "2022-12-31",
+        "reportDate": "2023-02-10",
+        "fiscalYear": 2022,
+        "revenue": 19316869414,
+        "ebitda": 2921982146,
+        "ebit": 2149307369,
+        "pretaxIncome": 1956138675,
+        "netIncome": 1545349553,
+        "eps": 2.81,
+        "dividendsPerShare": 1.26,
+        "sharesOutstanding": 550000000,
+        "totalDebt": 5014659300,
+        "cashAndEquivalents": 1545349553,
+        "totalEquity": 12536648250,
+        "totalAssets": 20184003682,
+        "operatingCashFlow": 2511193024,
+        "capex": -676090429,
+        "freeCashFlow": 1835102594
+      },
+      {
+        "period": "annual",
+        "fiscalQuarter": null,
+        "endDate": "2023-12-31",
+        "reportDate": "2024-02-10",
+        "fiscalYear": 2023,
+        "revenue": 19992959843,
+        "ebitda": 3024251521,
+        "ebit": 2224533127,
+        "pretaxIncome": 2024603528,
+        "netIncome": 1599436787,
+        "eps": 2.91,
+        "dividendsPerShare": 1.31,
+        "sharesOutstanding": 550000000,
+        "totalDebt": 5322125910,
+        "cashAndEquivalents": 1599436787,
+        "totalEquity": 13305314776,
+        "totalAssets": 21421556789,
+        "operatingCashFlow": 2599084780,
+        "capex": -699753595,
+        "freeCashFlow": 1899331185
+      },
+      {
+        "period": "annual",
+        "fiscalQuarter": null,
+        "endDate": "2024-12-31",
+        "reportDate": "2025-02-10",
+        "fiscalYear": 2024,
+        "revenue": 20692713438,
+        "ebitda": 3130100324,
+        "ebit": 2302391786,
+        "pretaxIncome": 2095464652,
+        "netIncome": 1655417075,
+        "eps": 3.01,
+        "dividendsPerShare": 1.35,
+        "sharesOutstanding": 550000000,
+        "totalDebt": 5644972226,
+        "cashAndEquivalents": 1655417075,
+        "totalEquity": 14112430565,
+        "totalAssets": 22721013209,
+        "operatingCashFlow": 2690052747,
+        "capex": -724244970,
+        "freeCashFlow": 1965807777
+      },
+      {
+        "period": "annual",
+        "fiscalQuarter": null,
+        "endDate": "2025-12-31",
+        "reportDate": "2026-02-10",
+        "fiscalYear": 2025,
+        "revenue": 21416958408,
+        "ebitda": 3239653835,
+        "ebit": 2382975499,
+        "pretaxIncome": 2168805915,
+        "netIncome": 1713356673,
+        "eps": 3.12,
+        "dividendsPerShare": 1.4,
+        "sharesOutstanding": 550000000,
+        "totalDebt": 5983898179,
+        "cashAndEquivalents": 1713356673,
+        "totalEquity": 14959745448,
+        "totalAssets": 24085190172,
+        "operatingCashFlow": 2784204593,
+        "capex": -749593544,
+        "freeCashFlow": 2034611049
+      }
+    ],
+    "ttm": [
+      {
+        "period": "ttm",
+        "fiscalQuarter": 3,
+        "endDate": "2026-09-30",
+        "reportDate": "2026-10-24",
+        "fiscalYear": 2026,
+        "revenue": 22166551953,
+        "ebitda": 3353041719,
+        "ebit": 2466379641,
+        "pretaxIncome": 2244714122,
+        "netIncome": 1773324156,
+        "eps": 3.22,
+        "dividendsPerShare": 1.45,
+        "sharesOutstanding": 550000000,
+        "totalDebt": 6339633858,
+        "cashAndEquivalents": 1773324156,
+        "totalEquity": 15849084646,
+        "totalAssets": 25517026280,
+        "operatingCashFlow": 2881651754,
+        "capex": -775829318,
+        "freeCashFlow": 2105822435
+      }
+    ],
+    "quarter": [
+      {
+        "period": "quarter",
+        "fiscalQuarter": 3,
+        "endDate": "2026-09-30",
+        "reportDate": "2026-10-24",
+        "fiscalYear": 2026,
+        "revenue": 22166551953,
+        "ebitda": 3353041719,
+        "ebit": 2466379641,
+        "pretaxIncome": 2244714122,
+        "netIncome": 1773324156,
+        "eps": 3.22,
+        "dividendsPerShare": 1.45,
+        "sharesOutstanding": 550000000,
+        "totalDebt": 6339633858,
+        "cashAndEquivalents": 1773324156,
+        "totalEquity": 15849084646,
+        "totalAssets": 25517026280,
+        "operatingCashFlow": 2881651754,
+        "capex": -775829318,
+        "freeCashFlow": 2105822435
+      }
+    ]
+  },
+  "estimates": {
+    "forwardEps": null,
+    "epsGrowthRate": null,
+    "source": "none"
+  },
+  "peers": [],
+  "priceHistory": [
+    {
+      "date": "2016-12-30",
+      "close": 20.61
+    },
+    {
+      "date": "2017-01-31",
+      "close": 20.67
+    },
+    {
+      "date": "2017-02-28",
+      "close": 20.73
+    },
+    {
+      "date": "2017-03-31",
+      "close": 20.79
+    },
+    {
+      "date": "2017-04-30",
+      "close": 20.85
+    },
+    {
+      "date": "2017-05-31",
+      "close": 20.91
+    },
+    {
+      "date": "2017-06-30",
+      "close": 20.97
+    },
+    {
+      "date": "2017-07-31",
+      "close": 21.03
+    },
+    {
+      "date": "2017-08-31",
+      "close": 21.09
+    },
+    {
+      "date": "2017-09-30",
+      "close": 21.15
+    },
+    {
+      "date": "2017-10-31",
+      "close": 21.21
+    },
+    {
+      "date": "2017-11-30",
+      "close": 21.27
+    },
+    {
+      "date": "2017-12-31",
+      "close": 21.33
+    },
+    {
+      "date": "2018-01-31",
+      "close": 21.39
+    },
+    {
+      "date": "2018-02-28",
+      "close": 21.45
+    },
+    {
+      "date": "2018-03-31",
+      "close": 21.51
+    },
+    {
+      "date": "2018-04-30",
+      "close": 21.57
+    },
+    {
+      "date": "2018-05-31",
+      "close": 21.63
+    },
+    {
+      "date": "2018-06-30",
+      "close": 21.69
+    },
+    {
+      "date": "2018-07-31",
+      "close": 21.75
+    },
+    {
+      "date": "2018-08-31",
+      "close": 21.81
+    },
+    {
+      "date": "2018-09-30",
+      "close": 21.87
+    },
+    {
+      "date": "2018-10-31",
+      "close": 21.93
+    },
+    {
+      "date": "2018-11-30",
+      "close": 21.99
+    },
+    {
+      "date": "2018-12-31",
+      "close": 22.05
+    },
+    {
+      "date": "2019-01-31",
+      "close": 22.11
+    },
+    {
+      "date": "2019-02-28",
+      "close": 22.17
+    },
+    {
+      "date": "2019-03-31",
+      "close": 22.23
+    },
+    {
+      "date": "2019-04-30",
+      "close": 22.29
+    },
+    {
+      "date": "2019-05-31",
+      "close": 22.35
+    },
+    {
+      "date": "2019-06-30",
+      "close": 22.41
+    },
+    {
+      "date": "2019-07-31",
+      "close": 22.47
+    },
+    {
+      "date": "2019-08-31",
+      "close": 22.53
+    },
+    {
+      "date": "2019-09-30",
+      "close": 22.59
+    },
+    {
+      "date": "2019-10-31",
+      "close": 22.65
+    },
+    {
+      "date": "2019-11-30",
+      "close": 22.71
+    },
+    {
+      "date": "2019-12-31",
+      "close": 22.77
+    },
+    {
+      "date": "2020-01-31",
+      "close": 22.84
+    },
+    {
+      "date": "2020-02-29",
+      "close": 22.9
+    },
+    {
+      "date": "2020-03-31",
+      "close": 22.97
+    },
+    {
+      "date": "2020-04-30",
+      "close": 23.04
+    },
+    {
+      "date": "2020-05-31",
+      "close": 23.1
+    },
+    {
+      "date": "2020-06-30",
+      "close": 23.17
+    },
+    {
+      "date": "2020-07-31",
+      "close": 23.24
+    },
+    {
+      "date": "2020-08-31",
+      "close": 23.31
+    },
+    {
+      "date": "2020-09-30",
+      "close": 23.37
+    },
+    {
+      "date": "2020-10-31",
+      "close": 23.44
+    },
+    {
+      "date": "2020-11-30",
+      "close": 23.51
+    },
+    {
+      "date": "2020-12-31",
+      "close": 23.58
+    },
+    {
+      "date": "2021-01-31",
+      "close": 23.65
+    },
+    {
+      "date": "2021-02-28",
+      "close": 23.71
+    },
+    {
+      "date": "2021-03-31",
+      "close": 23.78
+    },
+    {
+      "date": "2021-04-30",
+      "close": 23.85
+    },
+    {
+      "date": "2021-05-31",
+      "close": 23.91
+    },
+    {
+      "date": "2021-06-30",
+      "close": 23.98
+    },
+    {
+      "date": "2021-07-31",
+      "close": 24.05
+    },
+    {
+      "date": "2021-08-31",
+      "close": 24.12
+    },
+    {
+      "date": "2021-09-30",
+      "close": 24.18
+    },
+    {
+      "date": "2021-10-31",
+      "close": 24.25
+    },
+    {
+      "date": "2021-11-30",
+      "close": 24.32
+    },
+    {
+      "date": "2021-12-31",
+      "close": 24.39
+    },
+    {
+      "date": "2022-01-31",
+      "close": 24.46
+    },
+    {
+      "date": "2022-02-28",
+      "close": 24.54
+    },
+    {
+      "date": "2022-03-31",
+      "close": 24.61
+    },
+    {
+      "date": "2022-04-30",
+      "close": 24.69
+    },
+    {
+      "date": "2022-05-31",
+      "close": 24.76
+    },
+    {
+      "date": "2022-06-30",
+      "close": 24.84
+    },
+    {
+      "date": "2022-07-31",
+      "close": 24.91
+    },
+    {
+      "date": "2022-08-31",
+      "close": 24.99
+    },
+    {
+      "date": "2022-09-30",
+      "close": 25.06
+    },
+    {
+      "date": "2022-10-31",
+      "close": 25.14
+    },
+    {
+      "date": "2022-11-30",
+      "close": 25.21
+    },
+    {
+      "date": "2022-12-31",
+      "close": 25.29
+    },
+    {
+      "date": "2023-01-31",
+      "close": 25.36
+    },
+    {
+      "date": "2023-02-28",
+      "close": 25.44
+    },
+    {
+      "date": "2023-03-31",
+      "close": 25.51
+    },
+    {
+      "date": "2023-04-30",
+      "close": 25.59
+    },
+    {
+      "date": "2023-05-31",
+      "close": 25.66
+    },
+    {
+      "date": "2023-06-30",
+      "close": 25.74
+    },
+    {
+      "date": "2023-07-31",
+      "close": 25.81
+    },
+    {
+      "date": "2023-08-31",
+      "close": 25.89
+    },
+    {
+      "date": "2023-09-30",
+      "close": 25.96
+    },
+    {
+      "date": "2023-10-31",
+      "close": 26.04
+    },
+    {
+      "date": "2023-11-30",
+      "close": 26.11
+    },
+    {
+      "date": "2023-12-31",
+      "close": 26.19
+    },
+    {
+      "date": "2024-01-31",
+      "close": 26.26
+    },
+    {
+      "date": "2024-02-29",
+      "close": 26.34
+    },
+    {
+      "date": "2024-03-31",
+      "close": 26.41
+    },
+    {
+      "date": "2024-04-30",
+      "close": 26.49
+    },
+    {
+      "date": "2024-05-31",
+      "close": 26.56
+    },
+    {
+      "date": "2024-06-30",
+      "close": 26.64
+    },
+    {
+      "date": "2024-07-31",
+      "close": 26.71
+    },
+    {
+      "date": "2024-08-31",
+      "close": 26.79
+    },
+    {
+      "date": "2024-09-30",
+      "close": 26.86
+    },
+    {
+      "date": "2024-10-31",
+      "close": 26.94
+    },
+    {
+      "date": "2024-11-30",
+      "close": 27.01
+    },
+    {
+      "date": "2024-12-31",
+      "close": 27.09
+    },
+    {
+      "date": "2025-01-31",
+      "close": 27.17
+    },
+    {
+      "date": "2025-02-28",
+      "close": 27.25
+    },
+    {
+      "date": "2025-03-31",
+      "close": 27.33
+    },
+    {
+      "date": "2025-04-30",
+      "close": 27.42
+    },
+    {
+      "date": "2025-05-31",
+      "close": 27.5
+    },
+    {
+      "date": "2025-06-30",
+      "close": 27.58
+    },
+    {
+      "date": "2025-07-31",
+      "close": 27.66
+    },
+    {
+      "date": "2025-08-31",
+      "close": 27.75
+    },
+    {
+      "date": "2025-09-30",
+      "close": 27.83
+    },
+    {
+      "date": "2025-10-31",
+      "close": 27.91
+    },
+    {
+      "date": "2025-11-30",
+      "close": 28
+    },
+    {
+      "date": "2025-12-31",
+      "close": 28.08
+    },
+    {
+      "date": "2026-01-31",
+      "close": 28.15
+    },
+    {
+      "date": "2026-02-28",
+      "close": 28.23
+    },
+    {
+      "date": "2026-03-31",
+      "close": 28.3
+    },
+    {
+      "date": "2026-04-30",
+      "close": 28.38
+    },
+    {
+      "date": "2026-05-31",
+      "close": 28.45
+    },
+    {
+      "date": "2026-06-30",
+      "close": 28.53
+    },
+    {
+      "date": "2026-07-31",
+      "close": 28.6
+    },
+    {
+      "date": "2026-08-31",
+      "close": 28.68
+    },
+    {
+      "date": "2026-09-30",
+      "close": 28.75
+    },
+    {
+      "date": "2026-10-31",
+      "close": 28.83
+    },
+    {
+      "date": "2026-11-30",
+      "close": 28.9
+    },
+    {
+      "date": "2026-12-11",
+      "close": 28.98
+    }
+  ]
+}
