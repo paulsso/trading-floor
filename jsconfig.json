@@ -12,5 +12,5 @@
     "strict": true,
     "skipLibCheck": true
   },
-  "include": ["src/**/*.js", "server/**/*.js"]
+  "include": ["src/**/*.js", "server/**/*.js", "scripts/**/*.js"]
 }

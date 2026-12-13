@@ -19,6 +19,8 @@
     "test": "vitest run",
     "test:coverage": "vitest run --coverage",
     "test:e2e": "playwright test --pass-with-no-tests",
+    "data:check": "node scripts/data-check.js",
+    "fixtures:generate": "node scripts/make-fixtures.js && prettier --write src/data/fixtures",
     "prepare": "husky"
   },
   "lint-staged": {
@@ -47,6 +49,8 @@
     "vitest": "^5.1.2"
   },
   "dependencies": {
-    "chart.js": "^4.6.3"
+    "@hono/node-server": "^2.1.11",
+    "chart.js": "^4.6.3",
+    "hono": "^5.0.2"
   }
 }

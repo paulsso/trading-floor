@@ -14,8 +14,8 @@ export default defineConfig({
     include: ['tests/unit/**/*.test.js'],
     coverage: {
       provider: 'v8',
-      include: ['src/**/*.js'],
-      exclude: ['src/main.js'],
+      include: ['src/**/*.js', 'server/**/*.js'],
+      exclude: ['src/main.js', 'server/index.js', 'src/data/types.js'],
       reporter: ['text', 'html', 'lcov'],
       thresholds: {
         lines: 80,
